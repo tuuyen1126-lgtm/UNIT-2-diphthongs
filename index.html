@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Unit 2 – Vowels (Diphthongs)</title>
+<meta name="claude:search" content="Pronunciation practice page for pre-A1 English learners on the 8 English diphthongs in four pairs, such as /ɪə/ and /eɪ/. An overview with Vietnamese instructions, one example word and one example sentence per sound with translation, then a page for each sound listing lesson words with IPA and meaning plus practice sentences with Vietnamese translation, spoken by the device voice. Teal flashcard-style theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f9f9;--card:#fff;--ink:#17283a;--mut:#5f6b7a;--teal:#1b8a8f;--onteal:#fff;--lt:#e6f3f4;--bd:#cfe0e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a24;--card:#17283a;--ink:#e8f0f5;--mut:#9fb0bf;--teal:#4cc3c8;--onteal:#0f1a24;--lt:#1d3646;--bd:#2c4357}}
+:root[data-theme="dark"]{--bg:#0f1a24;--card:#17283a;--ink:#e8f0f5;--mut:#9fb0bf;--teal:#4cc3c8;--onteal:#0f1a24;--lt:#1d3646;--bd:#2c4357}
+html{color-scheme:light dark;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Calibri,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:14px}
+header{background:var(--teal);color:var(--onteal);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;font-size:14px;opacity:.9}
+.vbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px;font-size:14px;color:var(--mut)}
+.vbar select{font:inherit;font-size:14px;max-width:230px;padding:5px 8px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--ink)}
+.vnote{color:var(--mut);font-size:13px;margin:0 0 8px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
+nav button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--ink);padding:7px 12px;border-radius:999px;font:inherit;font-size:15px;cursor:pointer}
+nav button.on{background:var(--teal);color:var(--onteal);border-color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.tip{background:var(--lt);border-radius:12px;padding:12px 14px;margin-bottom:12px;font-size:15px}
+.tip b{color:var(--teal)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+@media (max-width:620px){.pair{grid-template-columns:1fr}}
+.pair .card{margin-bottom:0}
+.snd{display:flex;gap:12px;align-items:center}
+.sym{font:700 38px/1 "Segoe UI","Noto Sans",Arial,sans-serif;color:var(--teal);min-width:84px;text-align:center}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--lt);color:var(--teal);border-radius:999px;padding:1px 9px;margin-bottom:2px}
+.ex{font-size:20px;font-weight:700}
+.ipa{color:var(--mut);font-size:15px}
+.vi{font-size:15px}
+.grow{flex:1;min-width:0}
+.play{flex:none;border:0;background:var(--teal);color:var(--onteal);width:44px;height:44px;border-radius:50%;font-size:19px;cursor:pointer}
+.play.busy{outline:3px solid var(--lt);outline-offset:1px}
+.more{border:0;background:none;color:var(--teal);font:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:6px 0 0}
+.sen{border-top:1px solid var(--bd);margin-top:10px;padding-top:10px}
+.se{font-size:17px}
+.se mark,.ex mark{background:none;color:var(--teal);font-weight:700}
+.head{display:flex;gap:14px;align-items:center}
+.head .sym{font-size:52px;min-width:110px}
+.btn{border:0;background:var(--teal);color:var(--onteal);padding:10px 16px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:var(--lt);color:var(--teal)}
+h2{font-size:17px;color:var(--teal);margin:0 0 6px}
+.row{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd)}
+.row:last-child{border-bottom:0}
+.foot{display:flex;justify-content:space-between;gap:8px;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Unit 2 – Vowels (Diphthongs)</h1><p>Luyện phát âm 8 nguyên âm đôi · Pre A1</p></header>
+<div class="vbar"><label>Giọng đọc <select id="vs"><option>Đang tải…</option></select></label><label>Tốc độ <select id="sp"><option value="0.6">Rất chậm</option><option value="0.75">Chậm</option><option value="0.85" selected>Vừa</option><option value="1">Bình thường</option></select></label><label>Số lần đọc <select id="rp"><option value="1">1 lần</option><option value="2">2 lần</option></select></label></div>
+<p id="vn" class="vnote"></p>
+<nav id="nav"></nav>
+<main id="main"></main>
+</div>
+<script>
+var D=[{"s": "ɪə", "h": "Bắt đầu bằng /ɪ/ (i ngắn) rồi trượt nhẹ sang /ə/ (ơ rất nhẹ). Nghe gần giống “ia” trong từ “bia”, nhưng ngắn và nhẹ hơn.", "x": "beer", "w": [["beer", "/bɪə/", "bia"], ["ear", "/ɪə/", "cái tai"], ["near", "/nɪə/", "gần"], ["hear", "/hɪə/", "nghe"], ["here", "/hɪə/", "ở đây"], ["year", "/jɪə/", "năm"], ["clear", "/klɪə/", "rõ ràng"], ["really", "/ˈrɪəli/", "thực sự"]], "t": [["I’d like a cold *beer* after work.", "Tôi muốn một cốc bia lạnh sau giờ làm."], ["Is there a gas station *near* *here*?", "Gần đây có trạm xăng không?"], ["The meaning isn’t *really* *clear*!", "Ý nghĩa của nó không thực sự rõ ràng!"]]}, {"s": "eɪ", "h": "Bắt đầu bằng /e/ rồi trượt lên /ɪ/, miệng khép dần. Nghe gần giống “ây” trong tiếng Việt.", "x": "rain", "w": [["rain", "/reɪn/", "mưa"], ["day", "/deɪ/", "ngày"], ["play", "/pleɪ/", "chơi"], ["name", "/neɪm/", "tên"], ["cake", "/keɪk/", "bánh ngọt"], ["gate", "/ɡeɪt/", "cổng"], ["eight", "/eɪt/", "số tám"], ["wait", "/weɪt/", "chờ, đợi"], ["way", "/weɪ/", "con đường, cách"], ["station", "/ˈsteɪʃn/", "trạm, nhà ga"]], "t": [["It will *rain* tomorrow.", "Ngày mai trời sẽ mưa."], ["*Wait* at the *gate*, I’ll be there at *eight*!", "Hãy đợi ở cổng, tôi sẽ đến đó lúc tám giờ!"], ["Is this the quickest *way* to the *station*?", "Đây có phải đường nhanh nhất đến nhà ga không?"]]}, {"s": "ʊə", "h": "Bắt đầu bằng /ʊ/ (môi hơi tròn) rồi trượt sang /ə/ rất nhẹ. Nghe gần giống “ua”.", "x": "tour", "w": [["tour", "/tʊə/", "chuyến tham quan"], ["tourist", "/ˈtʊərɪst/", "khách du lịch"], ["sure", "/ʃʊə/", "chắc chắn"], ["poor", "/pʊə/", "nghèo; tội nghiệp"]], "t": [["We took a guided *tour* of the city.", "Chúng tôi đã đi một chuyến tham quan có hướng dẫn quanh thành phố."], ["The *poor* *tourist* wasn’t *sure* about that.", "Vị khách du lịch tội nghiệp không chắc về điều đó."], ["I will take a *tour* to Kuala Lumpur.", "Tôi sẽ đi tham quan Kuala Lumpur."]]}, {"s": "ɔɪ", "h": "Bắt đầu bằng /ɔː/ (môi tròn, miệng mở) rồi nhanh chóng trượt lên /ɪ/. Nghe gần giống “oi”.", "x": "coin", "w": [["coin", "/kɔɪn/", "đồng xu"], ["boy", "/bɔɪ/", "cậu bé"], ["toy", "/tɔɪ/", "đồ chơi"], ["enjoy", "/ɪnˈdʒɔɪ/", "thích thú, tận hưởng"], ["noise", "/nɔɪz/", "tiếng ồn"], ["noisy", "/ˈnɔɪzi/", "ồn ào"], ["pointed", "/ˈpɔɪntɪd/", "đã chỉ vào"], ["poison", "/ˈpɔɪzn/", "chất độc"]], "t": [["Those are *coins*, not *toys*.", "Đó là những đồng xu, không phải đồ chơi."], ["The *boy’s* *toys* are *noisy*.", "Đồ chơi của cậu bé rất ồn."], ["The *boy* *pointed* to the *poison*.", "Cậu bé chỉ vào chất độc."]]}, {"s": "əʊ", "h": "Bắt đầu bằng /ə/ (ơ nhẹ) rồi môi tròn dần sang /ʊ/, âm sau rõ hơn âm đầu. Nghe gần giống “âu”.", "x": "boat", "w": [["boat", "/bəʊt/", "chiếc thuyền"], ["go", "/ɡəʊ/", "đi"], ["joke", "/dʒəʊk/", "câu chuyện cười"], ["yoga", "/ˈjəʊɡə/", "yoga"], ["bowling", "/ˈbəʊlɪŋ/", "môn bowling"], ["own", "/əʊn/", "của riêng mình"], ["Joe", "/dʒəʊ/", "Joe (tên nam)"]], "t": [["They went out on a *boat*.", "Họ đã ra ngoài đi thuyền."], ["My hobbies are *going* to the gym and doing *yoga*.", "Sở thích của tôi là đi tập gym và tập yoga."], ["I rarely *go* *bowling*.", "Tôi hiếm khi đi chơi bowling."], ["*Joe* told a *joke* he wrote on his *own*.", "Joe kể một câu chuyện cười do chính anh ấy viết."]]}, {"s": "eə", "h": "Bắt đầu bằng /e/ rồi trượt sang /ə/ rất nhẹ ở cuối. Nghe gần giống “e-ơ”, kéo dài một chút.", "x": "bear", "w": [["bear", "/beə/", "con gấu"], ["air", "/eə/", "không khí"], ["hair", "/heə/", "tóc"], ["rarely", "/ˈreəli/", "hiếm khi"], ["there", "/ðeə/", "ở đó"], ["care", "/keə/", "quan tâm; chăm sóc"]], "t": [["I saw a *bear* in the forest.", "Tôi đã thấy một con gấu trong rừng."], ["I *rarely* go bowling.", "Tôi hiếm khi đi chơi bowling."], ["Wait at the gate, I’ll be *there* at eight!", "Hãy đợi ở cổng, tôi sẽ đến đó lúc tám giờ!"]]}, {"s": "aɪ", "h": "Bắt đầu bằng /a/ (miệng mở) rồi khép dần lên /ɪ/, âm cuối rõ ràng. Nghe gần giống “ai”.", "x": "time", "w": [["time", "/taɪm/", "thời gian"], ["eye", "/aɪ/", "con mắt"], ["bike", "/baɪk/", "xe đạp"], ["like", "/laɪk/", "thích"], ["kind", "/kaɪnd/", "tốt bụng"], ["quiet", "/ˈkwaɪət/", "ít nói; yên tĩnh"], ["shy", "/ʃaɪ/", "nhút nhát, ngại"], ["try", "/traɪ/", "cố gắng, thử"]], "t": [["I don’t have much *time* today.", "Hôm nay tôi không có nhiều thời gian."], ["Is she *kind*? – Yes, she is. She is *kind*, but a little bit *quiet*.", "Cô ấy có tốt bụng không? – Có. Cô ấy tốt bụng, nhưng hơi ít nói."], ["Don’t be *shy*! You can do it well. – Thanks a lot. *I* will *try*.", "Đừng ngại! Bạn làm tốt được mà. – Cảm ơn nhiều. Tôi sẽ cố gắng."], ["What color do you *like*? – *I* love brown.", "Bạn thích màu gì? – Tôi thích màu nâu."]]}, {"s": "aʊ", "h": "Bắt đầu bằng /a/ (miệng mở) rồi môi tròn dần sang /ʊ/, trượt rõ. Nghe gần giống “ao”.", "x": "house", "w": [["house", "/haʊs/", "ngôi nhà"], ["mouse", "/maʊs/", "con chuột"], ["down", "/daʊn/", "xuống"], ["cloud", "/klaʊd/", "đám mây"], ["now", "/naʊ/", "bây giờ"], ["brown", "/braʊn/", "màu nâu"], ["out", "/aʊt/", "ra ngoài"]], "t": [["Their *house* is very big.", "Nhà của họ rất to."], ["What are you doing *now*? – I’m checking the sound.", "Bây giờ bạn đang làm gì? – Tôi đang kiểm tra âm."], ["What color do you like? – I love *brown*.", "Bạn thích màu gì? – Tôi thích màu nâu."], ["They went *out* on a boat.", "Họ đã ra ngoài đi thuyền."]]}];
+var PAIRS=[[0,1],[2,3],[4,5],[6,7]];
+var cur=-1,token=0,VS=[],voice=null;
+var vs=document.getElementById("vs"),spd=document.getElementById("sp"),note=document.getElementById("vn");
+function score(v){var l=v.lang.replace("_","-"),n=v.name,x=0;if(/Natural|Neural|Online/i.test(n))x+=20;if(/Premium|Enhanced/i.test(n))x+=10;if(/^Google (UK|US) English/i.test(n))x+=12;if(/Samantha|Daniel|Serena|Karen|Moira|Kate|Oliver|Aria|Ryan|Sonia|Jenny|Libby/i.test(n))x+=6;if(l=="en-GB")x+=3;if(/Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Bad News|Good News|Bahh|Bells|Boing|Bubbles|Cellos|Wobble|Zarvox|Trinoids|Whisper|Albert|Organ|Superstar|Jester|Fred|Junior|Ralph|Kathy|Princess/i.test(n))x-=30;return x}
+function loadVoices(){if(!window.speechSynthesis){note.textContent="Trình duyệt này không hỗ trợ giọng đọc. Hãy mở bằng Chrome, Safari hoặc Edge.";return}
+ var all=speechSynthesis.getVoices().filter(function(v){return/^en/i.test(v.lang)});all.sort(function(a,b){return score(b)-score(a)});VS=all;
+ if(!all.length){vs.innerHTML="<option>Chưa có giọng tiếng Anh</option>";note.textContent="Máy chưa có giọng tiếng Anh. Hãy cài thêm giọng tiếng Anh trong phần cài đặt giọng nói của máy.";return}
+ vs.innerHTML=all.map(function(v,i){return'<option value="'+i+'">'+v.name+" ("+v.lang+")</option>"}).join("");
+ var saved=null;try{saved=localStorage.getItem("voiceName2")}catch(e){}
+ for(var i=0;i<all.length;i++)if(all[i].name==saved){vs.value=i}
+ voice=all[+vs.value];note.textContent=""}
+if(window.speechSynthesis){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+vs.onchange=function(){voice=VS[+vs.value];try{localStorage.setItem("voiceName2",voice.name)}catch(e){}};
+function stopAll(){token++;try{speechSynthesis.cancel()}catch(e){}document.querySelectorAll(".busy").forEach(function(b){b.classList.remove("busy")})}
+function say(txt,done){var t=txt.replace(/\*/g,"").replace(/’/g,"'").replace(/ – /g,". ");if(!/[.?!]$/.test(t))t+=".";var u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=+spd.value;u.onend=done;u.onerror=done;speechSynthesis.speak(u)}
+function sayN(txt,done){var c=+document.getElementById("rp").value,n=0,t=token;(function go(){say(txt,function(){if(t!=token)return;n++;if(n<c)setTimeout(go,700);else done()})})()}
+function play(txt,btn){if(!window.speechSynthesis)return;stopAll();if(btn)btn.classList.add("busy");setTimeout(function(){sayN(txt,function(){if(btn)btn.classList.remove("busy")})},60)}
+function playList(sel){if(!window.speechSynthesis)return;stopAll();var t=token,rows=document.querySelectorAll(sel+" .play"),n=0;
+ setTimeout(function next(){if(t!=token||n>=rows.length)return;var b=rows[n];b.classList.add("busy");sayN(b.dataset.t,function(){if(t!=token)return;b.classList.remove("busy");n++;setTimeout(next,900)})},60)}
+function sym(s){return "/"+s+"/"}
+function hl(t){return t.replace(/\*([^*]+)\*/g,"<mark>$1</mark>")}
+function nav(){var h='<button data-i="-1" class="'+(cur==-1?"on":"")+'">Tổng quan</button>';
+ D.forEach(function(d,i){h+='<button data-i="'+i+'" class="'+(cur==i?"on":"")+'">'+sym(d.s)+"</button>"});
+ document.getElementById("nav").innerHTML=h}
+function plain(t){return t.replace(/\*/g,"")}
+function tile(i){var d=D[i],x=d.w.filter(function(a){return a[0]==d.x})[0],s=d.t[0];
+ return '<div class="card"><div class="snd"><div class="sym">'+sym(d.s)+'</div><div class="grow"><span class="tag">NGUYÊN ÂM ĐÔI</span><div class="ex">'+x[0]+'</div><div class="ipa">'+x[1]+'</div><div class="vi">'+x[2]+'</div></div><button class="play" data-t="'+x[0]+'" aria-label="Nghe từ '+x[0]+'">🔊</button></div>'
+ +'<div class="sen"><div class="snd"><div class="grow"><div class="se">'+hl(s[0])+'</div><div class="vi" style="color:var(--mut)">'+s[1]+'</div></div><button class="play" data-t="'+plain(s[0])+'" aria-label="Nghe câu">🔊</button></div></div>'
+ +'<button class="more" data-i="'+i+'">Xem từ và câu luyện tập ›</button></div>'}
+function view(){nav();var m=document.getElementById("main"),h="";
+ if(cur==-1){
+  h='<div class="tip"><b>Cách học:</b> Nguyên âm đôi (diphthong) là <b>hai nguyên âm đọc liền trong một nhịp</b>: bắt đầu bằng âm thứ nhất (rõ và dài hơn) rồi trượt sang âm thứ hai (nhẹ hơn). Có <b>8 nguyên âm đôi</b>, xếp thành 4 cặp. Bấm 🔊 để nghe từ và câu ví dụ, nghe 2–3 lần rồi nhắc lại thật to. Bấm “Xem từ và câu luyện tập” để luyện từng âm.</div>';
+  PAIRS.forEach(function(p){h+='<div class="pair">'+tile(p[0])+tile(p[1])+"</div>"})
+ }else{
+  var d=D[cur];
+  h='<div class="card"><div class="head"><div class="sym">'+sym(d.s)+'</div><div class="grow"><span class="tag">NGUYÊN ÂM ĐÔI</span><div class="vi">'+d.h+'</div></div></div></div>';
+  h+='<div class="card wl"><h2>Từ cần nhớ</h2>';
+  d.w.forEach(function(w){h+='<div class="row"><div class="grow"><div class="ex">'+w[0]+'</div><div class="ipa">'+w[1]+'</div><div class="vi">'+w[2]+'</div></div><button class="play" data-t="'+w[0]+'" aria-label="Nghe từ '+w[0]+'">🔊</button></div>'});
+  h+='<button class="btn ghost" style="margin-top:10px" data-list=".wl">🔊 Nghe tất cả các từ</button></div>';
+  h+='<div class="card sl"><h2>Câu luyện đọc</h2>';
+  d.t.forEach(function(s){h+='<div class="row"><div class="grow"><div class="se">'+hl(s[0])+'</div><div class="vi" style="color:var(--mut)">'+s[1]+'</div></div><button class="play" data-t="'+plain(s[0])+'" aria-label="Nghe câu">🔊</button></div>'});
+  h+='<button class="btn ghost" style="margin-top:10px" data-list=".sl">🔊 Nghe tất cả các câu</button></div>';
+  h+='<div class="foot"><button class="btn ghost" data-i="'+(cur-1)+'">‹ '+(cur==0?"Tổng quan":sym(D[cur-1].s))+'</button>'+(cur<D.length-1?'<button class="btn ghost" data-i="'+(cur+1)+'">'+sym(D[cur+1].s)+' ›</button>':"")+"</div>"}
+ m.innerHTML=h}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+ if(b.dataset.t){play(b.dataset.t,b)}
+ else if(b.dataset.list){playList(b.dataset.list)}
+ else if(b.dataset.i!==undefined){stopAll();cur=+b.dataset.i;view();window.scrollTo(0,0)}});
+view();
+</script>
+</body>
+</html>
